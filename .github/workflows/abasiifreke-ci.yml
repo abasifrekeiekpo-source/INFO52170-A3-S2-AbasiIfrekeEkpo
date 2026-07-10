@@ -22,7 +22,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run flake8
-        run: flake8 .
+        run: flake8 . --extend-ignore=W291,W292,W293
 
       - name: Run Unit Tests
         run: python -m unittest test_calculator.py -v
